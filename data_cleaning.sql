@@ -115,3 +115,5 @@ COUNT(DISTINCT CustomerID) AS Customers,
 COUNT(DISTINCT StockCode) AS Products
 FROM online_retail;
 
+
+#..
